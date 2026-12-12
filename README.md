@@ -53,6 +53,15 @@ flowchart TD
 
 ## Local Setup
 
+Clone the repository:
+
+```bash
+git clone https://github.com/karthi-palanisamy/vault-agentic-sre-lab.git
+cd vault-agentic-sre-lab
+```
+
+> **Security notice:** This lab uses synthetic credentials. `demo-root` is a predefined root token for local development only. Never expose the development server externally, reuse this token in production, or store real credentials in this environment.
+
 Start Vault in a dedicated terminal:
 
 ```bash
@@ -148,3 +157,8 @@ Intelligence does not imply authority.
 AI agents should operate within independently enforced,
 least-privilege, time-bound, and auditable security
 boundaries.
+
+
+## License
+
+Licensed under the [MIT License](LICENSE).
