@@ -17,6 +17,11 @@ This project demonstrates how an AI-powered SRE agent
 can investigate a simulated production incident while
 operating within explicit security boundaries.
 
+## Learning Resources
+
+- [Designing Zero-Trust AI Agents for SRE](docs/designing-zero-trust-ai-agents-for-sre.md)
+
+
 ## Architecture
 
 ```mermaid
